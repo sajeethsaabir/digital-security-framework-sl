@@ -3792,9 +3792,7 @@ END OF TOOLKIT
 
 Stay Safe Online\!
 
-For questions, updates, or to report issues with this toolkit:
-
-Contact: [dss@dreamspace\.academy](mailto:dss@dreamspace.academy) 
+For questions, updates, or to report issues with this toolkit, please open an issue on the GitHub repository.
 
 Remember: Security is everyone's responsibility\. By following these guidelines
 

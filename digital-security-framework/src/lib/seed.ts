@@ -5,7 +5,7 @@ import * as path from 'path';
 const pool = new Pool({
   host: '/tmp/opencode',
   port: 5433,
-  database: 'dss_toolkit',
+  database: 'digital_security_framework',
   user: 'zuko',
 });
 
@@ -57,7 +57,7 @@ function extractMainContent(line: string): string {
 }
 
 async function seed() {
-  const filePath = path.join(process.cwd(), '..', 'dss-toolkit-v1.0.md');
+  const filePath = path.join(process.cwd(), '..', 'digital-security-framework-v1.0.md');
   const content = fs.readFileSync(filePath, 'utf-8');
   const lines = content.split('\n');
 

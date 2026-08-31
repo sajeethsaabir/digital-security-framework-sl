@@ -26,10 +26,10 @@ jobs:
         with:
           node-version: 20
           cache: npm
-          cache-dependency-path: dss-toolkit/package-lock.json
+          cache-dependency-path: digital-security-framework/package-lock.json
 
       - name: Install frontend dependencies
-        working-directory: dss-toolkit
+        working-directory: digital-security-framework
         run: npm ci
 
       - name: Install PostgreSQL
@@ -44,24 +44,24 @@ jobs:
           "$PGBIN/initdb" -D /tmp/opencode/pgdata -U zuko --auth=trust -E UTF8
           "$PGBIN/pg_ctl" -D /tmp/opencode/pgdata -l /tmp/opencode/pg.log \
             -o "-p 5433 -k /tmp/opencode" start
-          "$PGBIN/createdb" -h /tmp/opencode -p 5433 -U zuko dss_toolkit
+          "$PGBIN/createdb" -h /tmp/opencode -p 5433 -U zuko digital_security_framework
 
       - name: Create schema
         run: |
           PGBIN=$(ls -d /usr/lib/postgresql/*/bin | head -1)
-          "$PGBIN/psql" -h /tmp/opencode -p 5433 -U zuko -d dss_toolkit \
-            -f dss-toolkit/scripts/schema.sql
+          "$PGBIN/psql" -h /tmp/opencode -p 5433 -U zuko -d digital_security_framework \
+            -f digital-security-framework/scripts/schema.sql
 
       - name: Seed content database
-        working-directory: dss-toolkit
-        run: node scripts/seed.cjs ../dss-toolkit-v1.0.md
+        working-directory: digital-security-framework
+        run: node scripts/seed.cjs ../digital-security-framework-v1.0.md
 
       - name: Seed learning paths
-        working-directory: dss-toolkit
+        working-directory: digital-security-framework
         run: node scripts/seed-learning.cjs
 
       - name: Build static export
-        working-directory: dss-toolkit
+        working-directory: digital-security-framework
         run: npm run build:static
 
       - name: Configure Pages
@@ -70,7 +70,7 @@ jobs:
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
-          path: dss-toolkit/out
+          path: digital-security-framework/out
 
   deploy:
     needs: build

@@ -4,7 +4,7 @@ import { Pool } from 'pg';
 const pool = new Pool({
   host: process.env.DB_HOST || '/tmp/opencode',
   port: parseInt(process.env.DB_PORT || '5433', 10),
-  database: process.env.DB_NAME || 'dss_toolkit',
+  database: process.env.DB_NAME || 'digital_security_framework',
   user: process.env.DB_USER || 'zuko',
 });
 

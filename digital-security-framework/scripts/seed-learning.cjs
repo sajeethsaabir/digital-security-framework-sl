@@ -3,7 +3,7 @@ const { Pool } = require('pg');
 const pool = new Pool({
   host: '/tmp/opencode',
   port: 5433,
-  database: 'dss_toolkit',
+  database: 'digital_security_framework',
   user: 'zuko',
 });
 
