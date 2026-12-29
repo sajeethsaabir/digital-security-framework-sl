@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { getSections } from '@/lib/db';
 import { sectionGraphics, sectionColors } from '@/components/SectionGraphics';
+import NewsFeed from '@/components/NewsFeed';
 
 function ShieldIcon() {
   return (
@@ -188,9 +189,8 @@ export default async function Home() {
                 +94 11 2 691 691
               </a>
             </div>
-          </div>
-        </div>
-      </div>
+      {/* News Feed */}
+      <NewsFeed />
     </div>
   );
 }
