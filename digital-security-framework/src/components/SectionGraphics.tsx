@@ -228,6 +228,47 @@ function EmergencySiren({ color }: { color: string }) {
   );
 }
 
+function AINode({ color }: { color: string }) {
+  return (
+    <svg viewBox="0 0 160 160" className="w-full h-full">
+      <defs>
+        <radialGradient id="s7g" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stopColor={color} stopOpacity="0.2" />
+          <stop offset="100%" stopColor={color} stopOpacity="0" />
+        </radialGradient>
+      </defs>
+      <circle cx="80" cy="80" r="75" fill="url(#s7g)" />
+      <circle cx="80" cy="80" r="18" fill={color} fillOpacity="0.15" stroke={color} strokeWidth="1.5" />
+      <circle cx="80" cy="80" r="6" fill={color} opacity="0.8" />
+      {[[30,40],[130,40],[30,120],[130,120],[80,25],[80,135]].map(([x,y],i)=>(
+        <g key={i}>
+          <circle cx={x} cy={y} r="8" fill={color} fillOpacity="0.1" stroke={color} strokeWidth="1" />
+          <line x1={x} y1={y} x2={80} y2={80} stroke={color} strokeWidth="0.8" opacity="0.3" />
+        </g>
+      ))}
+    </svg>
+  );
+}
+
+function GovernanceScale({ color }: { color: string }) {
+  return (
+    <svg viewBox="0 0 160 160" className="w-full h-full">
+      <defs>
+        <radialGradient id="s8g" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stopColor={color} stopOpacity="0.2" />
+          <stop offset="100%" stopColor={color} stopOpacity="0" />
+        </radialGradient>
+      </defs>
+      <circle cx="80" cy="80" r="75" fill="url(#s8g)" />
+      <line x1="80" y1="40" x2="80" y2="120" stroke={color} strokeWidth="2" opacity="0.6" />
+      <line x1="45" y1="55" x2="115" y2="55" stroke={color} strokeWidth="2" opacity="0.6" />
+      <path d="M45 55l-12 25h24z" fill={color} fillOpacity="0.15" stroke={color} strokeWidth="1.2" />
+      <path d="M115 55l-12 25h24z" fill={color} fillOpacity="0.15" stroke={color} strokeWidth="1.2" />
+      <circle cx="80" cy="40" r="6" fill={color} opacity="0.7" />
+    </svg>
+  );
+}
+
 export const sectionGraphics = {
   '': ShieldBook,
   '1': AttackAlert,
@@ -236,6 +277,8 @@ export const sectionGraphics = {
   '4': BestPractices,
   '5': ReportScene,
   '6': EmergencySiren,
+  '7': AINode,
+  '8': GovernanceScale,
 } as Record<string, React.ComponentType<{ color: string }>>;
 
 export const sectionColors: Record<string, string> = {
@@ -246,6 +289,8 @@ export const sectionColors: Record<string, string> = {
   '4': '#facc15',
   '5': '#fb923c',
   '6': '#ef4444',
+  '7': '#a78bfa',
+  '8': '#60a5fa',
 };
 
 export const sectionTheme: Record<string, {

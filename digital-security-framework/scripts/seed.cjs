@@ -58,7 +58,8 @@ async function seed() {
     const cleanTitle = numMatch ? numMatch[2].trim() : title;
 
     // Skip resource and glossary sections (detected by number)
-    if (secNum === '7' || secNum === '8') continue;
+    if (secNum === '7' && /resource/i.test(cleanTitle)) continue;
+    if (secNum === '8' && /glossary/i.test(cleanTitle)) continue;
 
     const r = await q('INSERT INTO sections (section_number,title,sort_order) VALUES ($1,$2,$3) RETURNING id',
       [secNum, cleanTitle, sord++]);
@@ -101,6 +102,9 @@ async function seed() {
     { name: 'TRCSL Hotline', cat: 'Telecom Issues', phone: '2423', web: 'https://www.trc.gov.lk' },
     { name: 'TRCSL Office', cat: 'Telecom Issues', phone: '+94 11 2 671 228' },
     { name: 'CAA Hotline', cat: 'Consumer Complaints', phone: '1979', web: 'https://www.caa.gov.lk' },
+    { name: 'SLCERT AI Incident Reporting', cat: 'AI Incident', phone: '+94 11 2 691 691', email: 'incidents@cert.gov.lk', web: 'https://www.cert.gov.lk', desc: 'Report AI-related cyber incidents to SLCERT' },
+    { name: 'Data Protection Commission (PDPA)', cat: 'AI Incident', email: 'info@dpc.gov.lk', web: 'https://www.dpc.gov.lk', desc: 'Report AI data privacy violations under Personal Data Protection Act No. 9 of 2022' },
+    { name: 'ICTA Sri Lanka', cat: 'AI Incident', phone: '+94 11 2 369 099', email: 'info@icta.lk', web: 'https://www.icta.lk', desc: 'Report AI governance concerns in public sector' },
   ];
   for (const e of ecData) {
     await q('INSERT INTO emergency_contacts (category,name,phone,email,website,description,sort_order) VALUES ($1,$2,$3,$4,$5,$6,$7)',

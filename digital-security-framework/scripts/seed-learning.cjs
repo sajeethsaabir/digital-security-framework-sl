@@ -148,6 +148,46 @@ async function seedLearning() {
         { q: 'What should you do if money is being stolen from your bank account?', opts: ['Wait to see if more is taken', 'Post about it on social media first', 'Call your bank immediately to freeze the account', 'Transfer remaining money to another account'], correct: 2, exp: 'Your first call should be to your bank to freeze the account and stop further unauthorized transactions.' },
       ],
     },
+    {
+      title: 'AI Safety Basics',
+      section_num: '7',
+      description: 'Learn how to use AI tools safely and protect your privacy when interacting with AI systems.',
+      icon: 'ai',
+      difficulty: 'beginner',
+      minutes: 12,
+      steps: [
+        { num: 1, title: 'What Is AI?', content: 'AI is software that can perform tasks that normally require human intelligence, like understanding language, recognizing images, or making decisions.', action_type: 'read' },
+        { num: 2, title: 'Safe AI Usage', content: 'Never share personal data, passwords, or confidential work information with AI chatbots. Always verify AI-generated answers before acting on them.', action_type: 'read' },
+        { num: 3, title: 'Spotting Deepfakes', content: 'Deepfakes are AI-generated fake images, videos, or audio. Look for unnatural blinking, mismatched lip sync, and verify sources before sharing.', action_type: 'read' },
+        { num: 4, title: 'Hands-On: AI Privacy Check', content: 'Review your AI tool settings. Opt out of data training where possible. Check what data the provider retains.', action_type: 'practice' },
+        { num: 5, title: 'Test Your Knowledge', content: 'Take the AI safety quiz.', action_type: 'quiz', action_url: '/learn/quiz/7' },
+      ],
+      questions: [
+        { q: 'What should you NEVER share with an AI chatbot?', opts: ['General questions about recipes', 'Your NIC number and bank details', 'Public information about weather', 'Questions about math problems'], correct: 1, exp: 'Personal identifiers like NIC numbers and bank details should never be shared with AI tools.' },
+        { q: 'What is a deepfake?', opts: ['A fake website', 'AI-generated fake media that looks real', 'A type of virus', 'A phishing email'], correct: 1, exp: 'Deepfakes are AI-generated images, videos, or audio that convincingly mimic real people.' },
+        { q: 'Why should you verify AI-generated information?', opts: ['AI is always correct', 'AI can hallucinate and produce false information', 'AI is too slow', 'AI only works in English'], correct: 1, exp: 'AI systems can generate plausible but incorrect information. Always verify important facts.' },
+      ],
+    },
+    {
+      title: 'AI Governance Essentials',
+      section_num: '8',
+      description: 'Understand AI governance principles and how to apply them in Sri Lankan organizations.',
+      icon: 'governance',
+      difficulty: 'intermediate',
+      minutes: 18,
+      steps: [
+        { num: 1, title: 'AI Governance Basics', content: 'AI governance is the framework of policies, standards, and practices that ensure AI systems are developed and used responsibly.', action_type: 'read' },
+        { num: 2, title: 'Risk-Based Classification', content: 'AI systems should be classified by risk level: unacceptable, high, limited, and minimal risk, with controls proportional to risk.', action_type: 'read' },
+        { num: 3, title: 'Responsible AI Principles', content: 'Transparency, fairness, accountability, privacy, safety, inclusivity, and human oversight are the core principles of responsible AI.', action_type: 'read' },
+        { num: 4, title: 'Hands-On: AI Impact Assessment', content: 'Draft a simple AI impact assessment for an AI tool your organization uses or plans to use.', action_type: 'practice' },
+        { num: 5, title: 'Test Your Knowledge', content: 'Take the AI governance quiz.', action_type: 'quiz', action_url: '/learn/quiz/8' },
+      ],
+      questions: [
+        { q: 'What is the primary goal of AI governance?', opts: ['To ban all AI technology', 'To ensure AI is developed and used responsibly', 'To maximize AI company profits', 'To replace human workers'], correct: 1, exp: 'AI governance ensures AI systems are safe, fair, transparent, and accountable.' },
+        { q: 'Which AI system would be classified as high-risk?', opts: ['A spam filter', 'An AI system for hiring decisions', 'A music recommendation engine', 'A grammar checker'], correct: 1, exp: 'AI used in employment decisions is high-risk because it affects people\'s livelihoods.' },
+        { q: 'What does human-in-the-loop mean?', opts: ['AI works autonomously', 'A human reviews and can override AI decisions', 'Humans write the code', 'AI replaces humans'], correct: 1, exp: 'Human-in-the-loop means a person reviews AI outputs and can intervene or override them.' },
+      ],
+    },
   ];
 
   for (const path of paths) {

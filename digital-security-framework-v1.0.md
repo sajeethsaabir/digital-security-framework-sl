@@ -3802,3 +3802,85 @@ and community\.
 
 Thank you for taking the time to improve your digital security\!
 
+
+# <a id="_TocAI7"></a>7. ARTIFICIAL INTELLIGENCE: UNDERSTANDING AND SAFE USE
+
+## <a id="_TocAI71"></a>7.1 WHAT IS ARTIFICIAL INTELLIGENCE
+
+> Artificial Intelligence (AI) is software that can perform tasks that normally require human intelligence.
+
+- Common AI tools Sri Lankans use: ChatGPT, Gemini, Copilot, Claude
+- How AI learns from data
+- Difference between AI, machine learning, and generative AI
+- AI embedded in everyday apps (social media, banking, search)
+
+> 💡 AI is a tool — use it wisely and verify its outputs.
+
+## <a id="_TocAI72"></a>7.2 SAFE USE OF AI TOOLS
+
+- Never share personal identifiers (NIC, passport, bank details) with AI chatbots
+- Do not paste confidential work data into public AI tools
+
+> ⚠ Never share your NIC number or bank details with an AI chatbot.
+
+□ Review privacy settings and opt out of training data usage where possible
+
+## <a id="_TocAI73"></a>7.3 RECOGNIZING AI-GENERATED CONTENT AND DEEPFAKES
+
+- Signs of deepfake images and videos
+- AI-generated voice cloning scams
+- Verify before sharing
+
+## <a id="_TocAI74"></a>7.4 AI AND YOUR PRIVACY
+
+- What data AI systems collect
+- Right to deletion requests
+- Sri Lanka Personal Data Protection Act No. 9 of 2022 implications
+
+□ Protect your biometric data
+
+## <a id="_TocAI75"></a>7.5 AI FOR CYBERSECURITY DEFENSE
+
+- Using AI to detect phishing
+- AI-powered password managers and security tools
+
+# <a id="_TocAI8"></a>8. AI GOVERNANCE AND RESPONSIBLE AI IN SRI LANKA
+
+## <a id="_TocAI81"></a>8.1 AI GOVERNANCE LANDSCAPE IN SRI LANKA
+
+- Current state of AI regulation in Sri Lanka
+- Role of ICTA, TRCSL, and Ministry of Technology
+
+## <a id="_TocAI82"></a>8.2 PRINCIPLES OF RESPONSIBLE AI
+
+- Transparency and explainability
+- Fairness and non-discrimination
+- Accountability and human oversight
+
+□ Apply responsible AI principles in your organization
+
+## <a id="_TocAI83"></a>8.3 AI RISK CLASSIFICATION
+
+1. Unacceptable risk AI
+2. High-risk AI
+3. Limited risk AI
+4. Minimal risk AI
+
+> ⚠ High-risk AI requires strict oversight.
+
+## <a id="_TocAI84"></a>8.4 AI FOR ORGANIZATIONS AND DEVELOPERS IN SRI LANKA
+
+- AI impact assessment templates
+- Bias testing and fairness audits
+
+## <a id="_TocAI85"></a>8.5 AI ETHICS IN PUBLIC SERVICES
+
+- AI in government decision-making
+- Right to human review of automated decisions
+
+## <a id="_TocAI86"></a>8.6 REPORTING AI-RELATED INCIDENTS
+
+1. Types of AI incidents
+2. Where to report in Sri Lanka (SLCERT, Police, PDP Commission)
+
+□ Collect evidence before reporting
